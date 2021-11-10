@@ -26,3 +26,12 @@ By default Ubuntu includes a modem manager which blocks the use of the serial po
 sudo usermod -a -G dialout $USER
 sudo apt-get remove modemmanager -y
 ```
+
+### Enabling SSH
+By default ssh is not installed on Ubuntu 20.4 LTS. In order to avoid the need for a monitor keyboard and mouse for each drone in the swarm during development it can be installed and enabled with the following terminal commands.
+
+```sh
+sudo apt update
+sudo apt install openssh-server
+sudo ufw allow ssh
+```
