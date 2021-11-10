@@ -9,4 +9,8 @@ Once Installed there are a few extensions that will make development easier and 
 * Remote Development
 * Remote - SSH
 
-Once these extensions are installed and the drone has been set up with a static IP address navigate to the remote tab on the left of the interface and click on the + next to 'ssh targets'. Now enter the following.
+Once these extensions are installed and the drone has been set up with a static IP address navigate to the remote tab on the left of the interface and click on the + next to 'ssh targets'. Now enter the following where user is the username chosen when Ubuntu was installed on the UP Core companion Computer and ip_address is the static IP address chosen during network configuration.
+
+```sh
+ssh user@ip_address
+```
