@@ -4,10 +4,22 @@ The hardware being used for this demonstration is the [PX4 Vision Autonomy Devel
 
 The only hardware setup required is to install the TBS Crossfire Nano Rx.
 
+### Receiver Installation
+
 1. Solder Header pins to ground, 5V and CH1 pins.
 2. Connect Rx header pins to port marked DSM/SBUS RC on Pixhawk 4 with included cable.
 3. Bind Rx to radio.
 4. Run crossfire lua script on radio, select Nano Rx and change CH1 to sbus.
+
+### WiFi Telemetry Setup
+
+By default the PX4 Vision Autonomy Devlopment Kit comes with an ESP8266 WiFi Telemetry module which is set to access point mode. This will broadcast a network which the ground station can connect to to receive telemetry. For the purposes of the demonstration the ESP8266 module needs to be in station mode instead. When in station mode the module will connect to an existing wifi network and telemetry can be passed to the ground control station through the network. This means one ground station can receive telemetry from multiple drones through the same WiFi network. Though QGroundcontrol offers a setup inteface for the module it is not functional, therefore the browser setup interface must be used.
+
+1. Connect to the wireless access point created by the ESP8266 module, in the case of the PX4 Vision Autonomy Development Kit the SSID and password are both pixhawk4.
+2. Navigate to [http://192.168.4.1/](http://192.168.4.1/) in a browser.
+3. click on 'Setup'.
+4. Set the 'WiFi Mode' to 'Station', set the 'WiFi Channel' to 6, enter the SSID and password of the existing wifi network into 'Station SSID' and 'Station Password'. All other settings can be left as default.
+5. Assign a static IP to the WiFi Telemetry module following the instructions in the
 
 ## Software Setup
 
