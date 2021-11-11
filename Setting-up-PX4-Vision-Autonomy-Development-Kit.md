@@ -18,8 +18,9 @@ By default the PX4 Vision Autonomy Devlopment Kit comes with an ESP8266 WiFi Tel
 1. Connect to the wireless access point created by the ESP8266 module, in the case of the PX4 Vision Autonomy Development Kit the SSID and password are both pixhawk4.
 2. Navigate to [http://192.168.4.1/](http://192.168.4.1/) in a browser.
 3. click on 'Setup'.
-4. Set the 'WiFi Mode' to 'Station', set the 'WiFi Channel' to 6, enter the SSID and password of the existing wifi network into 'Station SSID' and 'Station Password'. All other settings can be left as default.
-5. Assign a static IP to the WiFi Telemetry module following the instructions in the (Setting up the Local network)[Setting up the Local network] page. The setup page can now be accessed by navigating to the new static IP in the browser.
+4. Set the 'WiFi Mode' to 'Station', set the 'WiFi Channel' to 6, enter the SSID and password of the existing wifi network into 'Station SSID' and 'Station Password', all other settings can be left as default. Save these settings and reboot the drone.
+5. The WiFi Module should now reboot in station mode and connect to the existing network, telemetry should now be visible in port 14550 in QGroundcontrol.
+6. Assign a static IP to the WiFi Telemetry module following the instructions in the [Setting up the Local Network](https://github.com/CUEDOS/cascade-demo/wiki/Setting-up-the-Local-Network#assign-static-ip-addresses) page. The setup page can now be accessed by navigating to the new static IP in the browser.
 
 ## Software Setup
 
