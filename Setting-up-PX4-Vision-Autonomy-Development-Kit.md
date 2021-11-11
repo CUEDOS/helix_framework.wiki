@@ -4,8 +4,6 @@ The hardware being used for this demonstration is the [PX4 Vision Autonomy Devel
 
 The only hardware setup required is to install the TBS Crossfire Nano Rx.
 
-test
-
 ### Receiver Installation
 
 1. Solder Header pins to ground, 5V and CH1 pins.
