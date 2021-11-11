@@ -19,7 +19,7 @@ By default the PX4 Vision Autonomy Devlopment Kit comes with an ESP8266 WiFi Tel
 2. Navigate to [http://192.168.4.1/](http://192.168.4.1/) in a browser.
 3. click on 'Setup'.
 4. Set the 'WiFi Mode' to 'Station', set the 'WiFi Channel' to 6, enter the SSID and password of the existing wifi network into 'Station SSID' and 'Station Password'. All other settings can be left as default.
-5. Assign a static IP to the WiFi Telemetry module following the instructions in the
+5. Assign a static IP to the WiFi Telemetry module following the instructions in the (Setting up the Local network)[Setting up the Local network] page. The setup page can now be accessed by navigating to the new static IP in the browser.
 
 ## Software Setup
 
