@@ -1,5 +1,5 @@
 * [Home](https://github.com/CUEDOS/cascade-demo/wiki)
-* [Installation](https://github.com/CUEDOS/cascade-demo/wiki/Installing-Ubuntu-&-dependancies)
+* [Installation](https://github.com/CUEDOS/cascade-demo/wiki/Installing-Ubuntu-&-dependencies)
 * [Getting Started](https://github.com/CUEDOS/cascade-demo/wiki/Getting-Started)
   * [Using QGroundControl](https://github.com/CUEDOS/cascade-demo/wiki/Creating-a-Path-plan-in-QGroundControl)
   * [Setting up PX4 Vision](https://github.com/CUEDOS/cascade-demo/wiki/Setting-up-PX4-Vision-Autonomy-Development-Kit)
