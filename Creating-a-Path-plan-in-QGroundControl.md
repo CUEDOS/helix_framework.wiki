@@ -15,6 +15,7 @@ sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-gl -y
 chmod +x ./QGroundControl.AppImage
 ```
 6) Now, you have QGroundControl installed on your computer. You can open it by double clicking on file  QgroundControl.AppImage in Downloads.
+
 (This section is inferred from 2:40 to 4:15 of the clip on: https://www.youtube.com/watch?v=-zEddRFbMvQ)
 ## Running QGroundControl with Gazebo and PX4 Firmware to create a plan based on waypoints
 1) Open QGoruondControl by double clicking on file QgroundControl.AppImage in Downloads.
