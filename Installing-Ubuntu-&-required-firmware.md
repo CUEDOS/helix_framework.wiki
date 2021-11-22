@@ -22,3 +22,8 @@ Now we should partition the rest of the external hard drive to use it to save yo
 2) Click on “unallocated” part of your external hard and then click on Create at the right side. 
 3) Assign this remaining space as NTFS to store your data by choosing File system as NTFS and click on OK. Afterward, click on “Execute Operations”.
 Note: Windows can just recognize FAT32 and NTFS file system to store data.
+# Installing Gazebo
+1) Go to http://gazebosim.org/.
+2) Click on Download icon. Then on Debian icon. 
+3) Copy the download script and paste it in Terminal to download and install Gazebo.
+(You can find Terminal by searching it in your Applications)
