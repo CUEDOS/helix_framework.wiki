@@ -27,4 +27,4 @@ export PX4_HOME_ALT=0
 make px4_sitl gazebo
 ```
 3) Now you should be able to see your quadrotor as a red arrow in QGroundControl and also in Gazebo. If you click on the quadrotor in Gazebo, you can see the quadrotor in a white cube to be more obvious.
-![Figure 1: Arrow of the quadrotor in QGroundControl](https://github.com/CUEDOS/cascade-demo/blob/main/img/arrow.png)
+              ![Figure 1: Arrow of the quadrotor in QGroundControl](https://github.com/CUEDOS/cascade-demo/blob/main/img/arrow.png)
