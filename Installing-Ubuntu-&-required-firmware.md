@@ -36,17 +36,3 @@ Now, you have Gazebo and PX4 Firmware installed on your Ubuntu.
 (On PX4 website, it is mentioned to use cd/path/to/PX4-Autopilot as the PX4 repository, but be aware that cd/path/to/ is just a symbol of a path to Firmware of PX4-Autopilot which is cd Firmware)
 2) Then write make px4_sitl gazebo in Terminal.
 (Section 4 is inferred from: https://docs.px4.io/master/en/simulation/gazebo.html)
-# 5. Installing QgroundControl and Running it with Gazebo and PX4 Firmware and creating a plan
-## 5.1. Installing QgroundControl
-Through QgroundControl, you can plan the desired path for your drone visually and run your simulation with Gazebo and PX4 Firmware.
-1) go to  http://qgroundcontrol.com/ and click on download icon.
-2) Write the following commands mentioned on the above website for Linux Ubuntu in Terminal, one-by-one and press Enter.
-sudo usermod -a -G dialout $USER
-sudo apt-get remove modemmanager -y
-sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-gl -y
-3) Click on the hyperlink of “1. Download QgroundControl.AppImage.” on the website to download the file.
-4) Now, open Downloads file of your computer and check file “QgroundControl.AppImage” to be there. Right click on the environment of Downloads and select “Open in Terminal”.
-5) Write the following commands mentioned on the above website in Terminal and press Enter.
-chmod +x ./QGroundControl.AppImage
-6) Now, you have QGroundControl installed on your computer. You can open it by double clicking on file  QgroundControl.AppImage in Downloads.
-(Section 5.1 is inferred from 2:40 to 4:15 of the clip on: https://www.youtube.com/watch?v=-zEddRFbMvQ)
