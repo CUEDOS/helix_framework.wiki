@@ -1,3 +1,3 @@
 Cascade Demo
-* [Home][home]
+* [Home][https://github.com/CUEDOS/cascade-demo/wiki]
 * [Instalation]
