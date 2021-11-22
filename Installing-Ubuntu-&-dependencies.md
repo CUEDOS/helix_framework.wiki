@@ -28,7 +28,7 @@ Note: Windows can just recognize FAT32 and NTFS file system to store data.
 3) Copy the download script and paste it in Terminal to download and install Gazebo.
 (You can find Terminal by searching it in your Applications)
 # 3. Installing PX4 Firmware (PX4-Autopilot)
-Install the firmware step-by-step according to the official clip on: 
+Install the firmware step-by-step according to the official clip on:
 https://docs.px4.io/master/en/dev_setup/dev_env_linux_ubuntu.html
 # 4. Running Gazebo with PX4 Firmware (PX4-Autopilot)
 Now, you have Gazebo and PX4 Firmware installed on your Ubuntu.
