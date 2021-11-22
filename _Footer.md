@@ -3,6 +3,7 @@
 1) Download the latest LTS (long-term support) version of Ubuntu from https://ubuntu.com/download/desktop. Save the ISO file on your computer (not on a flash memory).
 2) Download Rufus to make a live USB from https://rufus.ie/en/.
 3) Now, open Rufus and attach your flash memory. In Rufus, click on Select and choose the downloaded iso file. Also, select GPT for “Partition scheme” and UEFI for “Target system”. Then, click on START. If you see a window asking you how to write the image, click on “Write in ISO image mode (Recommended)”.
+
 NOTE: All the data on the flash memory will be deleted through this process.
 4) When you see “Ready” in Status section, you can click on “Close” and restart your computer to commence installing Ubuntu.
 (Section 1.1 is inferred from https://itsfoss.com/create-live-usb-of-ubuntu-in-windows/)
