@@ -1,0 +1,18 @@
+# Installing Ubuntu Desktop
+## Downloading Ubuntu and making live USB
+1) Download the latest LTS (long-term support) version of Ubuntu from https://ubuntu.com/download/desktop. Save the iso file on your computer (not on a flash memory).
+2) Download Rufus to make a live USB from https://rufus.ie/en/.
+3) Now, open Rufus and attach your flash memory. In Rufus, click on Select and choose the downloaded iso file. Also, select GPT for “Partition scheme” and UEFI for “Target system”. Then, click on START. If you see a window asking you how to write the image, click on “Write in ISO image mode (Recommended)”.
+NOTE: All the data on the flash memory will be deleted through this process.
+4) When you see “Ready” in Status section, you can click on “Close” and restart your computer to commence installing Ubuntu.
+(Section 1.1 is inferred from https://itsfoss.com/create-live-usb-of-ubuntu-in-windows/)
+## Installing Ubuntu on an external hard drive
+NOTE: When you install Ubuntu on an external hard drive, you can have a portable Ubuntu and just. Your external hard drive and computer should support USB3.
+1) When the computer is starting, press Esc key (for ASUS laptops). Then from the “boot driver”, choose “UEFI: name of your flash memory”. UEFI is specification that defines a software interface between an operating system and platform firmware.
+2) Follow the instructions on step-by-step (select your external hard drive instead of flash memory mentioned on this page):
+ https://www.fosslinux.com/10212/how-to-install-a-complete-ubuntu-on-a-usb-flash-drive.htm
+Note: Don’t install Ubuntu on a flash memory because it will get so hot and causes some overcurrent issues.
+Note: I assigned 100 Gigabytes of my external hard to FAT32 and 100 Gigabytes of it to EXT4 for Ubuntu at the partitioning step mentioned on the above website.
+3) At the end, restart the computer. When the computer is starting, press Esc key (for ASUS laptops). Then from the “boot driver”, don’t choose any “UEFI” and just choose your hard drive name to start Ubuntu.
+Note 1: Ubuntu uses LibreOffice as Office in Windows. However, LibreOffice doesn’t have Times New Roman and some other fonts by default. So you should add these fonts to LibreOffice. Follow the instructions of this clip to do so: https://www.youtube.com/watch?v=pi4lI5AqMww
+Note 2: To number the headings of a whole document in LibreOffice, we should click on Tools then on Chapter Numbering. Then you can assign Level 1 to heading 1, Level 2 to heading to and so on. Then click on Insert then on Cross-reference to cite the headings.
