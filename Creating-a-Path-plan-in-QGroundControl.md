@@ -3,9 +3,11 @@
 Through QgroundControl, you can plan the desired path for your drone visually and run your simulation with Gazebo and PX4 Firmware.
 1) go to  http://qgroundcontrol.com/ and click on download icon.
 2) Write the following commands mentioned on the above website for Linux Ubuntu in Terminal, one-by-one and press Enter.
+```sh
 sudo usermod -a -G dialout $USER
 sudo apt-get remove modemmanager -y
 sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-gl -y
+```
 3) Click on the hyperlink of “1. Download QgroundControl.AppImage.” on the website to download the file.
 4) Now, open Downloads file of your computer and check file “QgroundControl.AppImage” to be there. Right click on the environment of Downloads and select “Open in Terminal”.
 5) Write the following commands mentioned on the above website in Terminal and press Enter.
