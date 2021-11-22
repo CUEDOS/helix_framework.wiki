@@ -1,4 +1,4 @@
-# 1.Installing Ubuntu Desktop
+# 1. Installing Ubuntu Desktop
 ## Downloading Ubuntu and making live USB
 1) Download the latest LTS (long-term support) version of Ubuntu from https://ubuntu.com/download/desktop. Save the ISO file on your computer (not on a flash memory).
 2) Download Rufus to make a live USB from https://rufus.ie/en/.
