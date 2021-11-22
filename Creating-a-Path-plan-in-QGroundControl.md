@@ -15,8 +15,8 @@ chmod +x ./QGroundControl.AppImage
 ## 5.2 Running QGroundControl with Gazebo and PX4 Firmware to create a plan based on waypoints
 1) Open QGoruondControl by double clicking on file QgroundControl.AppImage in Downloads.
 2) Write cd Firmware in the terminal. Write the following codes in terminal to make the quadrotor at its home location and open Gazebo with PX4. (The following location is in Manchester city)
-`export PX4_HOME_LAT=53.4800000000000000`
-`export PX4_HOME_LON=-2.2400000000000000`
-`export PX4_HOME_ALT=0`
-`make px4_sitl gazebo`
+`export PX4_HOME_LAT=53.4800000000000000
+export PX4_HOME_LON=-2.2400000000000000
+export PX4_HOME_ALT=0
+make px4_sitl gazebo`
 3) Now you should be able to see your quadrotor as a red arrow in QGroundControl and also in Gazebo. If you click on the quadrotor in Gazebo, you can see the quadrotor in a white cube to be more obvious.
