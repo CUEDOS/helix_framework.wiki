@@ -16,3 +16,9 @@ Note: I assigned 100 Gigabytes of my external hard to FAT32 and 100 Gigabytes of
 3) At the end, restart the computer. When the computer is starting, press Esc key (for ASUS laptops). Then from the “boot driver”, don’t choose any “UEFI” and just choose your hard drive name to start Ubuntu.
 Note 1: Ubuntu uses LibreOffice as Office in Windows. However, LibreOffice doesn’t have Times New Roman and some other fonts by default. So you should add these fonts to LibreOffice. Follow the instructions of this clip to do so: https://www.youtube.com/watch?v=pi4lI5AqMww
 Note 2: To number the headings of a whole document in LibreOffice, we should click on Tools then on Chapter Numbering. Then you can assign Level 1 to heading 1, Level 2 to heading to and so on. Then click on Insert then on Cross-reference to cite the headings.
+## Partitioning the rest of hard drive
+Now we should partition the rest of the external hard drive to use it to save your files.
+1) On windows, install EaseUS Partition Master software.
+2) Click on “unallocated” part of your external hard and then click on Create at the right side. 
+3) Assign this remaining space as NTFS to store your data by choosing File system as NTFS and click on OK. Afterward, click on “Execute Operations”.
+Note: Windows can just recognize FAT32 and NTFS file system to store data.
