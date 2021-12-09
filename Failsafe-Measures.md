@@ -1,0 +1,1 @@
+There are two conditions triggering failsafe mode.
