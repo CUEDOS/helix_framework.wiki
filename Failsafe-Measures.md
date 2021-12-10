@@ -9,4 +9,4 @@ The frequency of loosing offboard connection is so rare because it uses cable co
 | Type of connection loss |          Reason          |  Frequency  |    Measure    |  Challenge of Measure |
 |:-----------------------:|:------------------------:|:-----------:|:-------------:|:---------------------:|  
 |    loss of offboard     | loss of cable connection |    rarely   |       landing immediately    |  landing on slopes    |
-|    loss of MQTT         | loss of WiFi connection  |    often    |   return home after a few seconds |not knowing altitude of other drones|
+|    loss of MQTT         | loss of WiFi connection  |    often    |   triggering return home after a few seconds |not knowing altitude of other drones|
