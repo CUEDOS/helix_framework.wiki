@@ -1,4 +1,5 @@
 There are two conditions triggering failsafe mode. The conditions are as follows:
 1. Connection between the onboard computer and the flight controller is lost (loss of offboard connection)
 2. Telemetry connection between the drone and the Ground station is lost (loss of MQTT connection)
-# Connection between the onboard computer and the flight controller is lost (loss of offboard connection)
+
+loss of offboard connection is more dangerous than loss of MQTT connection, because in the case of loosing offboard connection we do not have a computer on the drone to run our emergency code. Therefore, the safest and only decision we can make is to land the drone.
