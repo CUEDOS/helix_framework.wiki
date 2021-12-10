@@ -6,7 +6,7 @@ loss of offboard connection is more dangerous than loss of MQTT connection, beca
 
 The frequency of loosing offboard connection is so rare because it uses cable connection. But the frequency of loosing MQTT connection is often because the connection is wireless.
 
-| Type of connection loss |  Frequency  |
-| ----------------------- | ----------- |
-|    loss of offboard     |             |
+| Type of connection loss |          Reason         |  Frequency  |
+| ----------------------- | ------------------------| ----------- |
+|    loss of offboard     | loss of cable connection|    rarely   |   
 | Paragraph               | Text        |
