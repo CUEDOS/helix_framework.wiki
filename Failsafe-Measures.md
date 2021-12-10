@@ -6,7 +6,7 @@ loss of offboard connection is more dangerous than loss of MQTT connection, beca
 
 The frequency of loosing offboard connection is so rare because it uses cable connection. But the frequency of loosing MQTT connection is often because the connection protocol is WiFi.
 
-| Type of connection loss |          Reason          |  Frequency  |    Measure    |  Challenge of Measure |
+| Type of connection loss |           Cause          |  Frequency  |    Measure    |  Challenge of Measure |
 |:-----------------------:|:------------------------:|:-----------:|:-------------:|:---------------------:|  
 |    loss of offboard     | loss of cable connection |    rarely   |       landing immediately    |  landing on slopes    |
 |    loss of MQTT         | loss of WiFi connection  |    often    |   triggering return home after a few seconds |not knowing altitude of other drones|
