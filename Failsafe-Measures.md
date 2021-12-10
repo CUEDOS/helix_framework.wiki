@@ -4,7 +4,7 @@ There are two conditions triggering failsafe mode. The conditions are as follows
 
 loss of offboard connection is more dangerous than loss of MQTT connection, because in the case of loosing offboard connection we do not have a computer on the drone to run our emergency code. Therefore, the safest and only decision we can make is to land the drone. We should keep in mind that landing on slopes may be challenging for the drone losing its onboard computer.
 
-The frequency of loosing offboard connection is so rare because it uses cable connection. But the frequency of loosing MQTT connection is often because the connection is wireless.
+The frequency of loosing offboard connection is so rare because it uses cable connection. But the frequency of loosing MQTT connection is often because the connection protocol is WiFi.
 
 | Type of connection loss |          Reason          |  Frequency  |
 | ----------------------- | ------------------------ | ----------- |
