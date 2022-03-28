@@ -3,18 +3,18 @@ We define centered corridors for our drones through our Ground Control Station. 
 ## 1.1. Points of Corridors
 We define a list of ordered points as center of a corridor in which each drone should fly without collision based on their decentralized swarming rules. It is noteworthy that the points are not time-based, but they are ordered which means that when a drone is flying based on its current point of the list, tries to pass the next point. When it has passed the next point, the point is considered as the drone’s current one. The list containing the points of each drone's corridor is sent to each drone thorough our Ground Control Station. For instance, the equation of center points of a corridor as an ellipse with origin point of (x<sub>0</sub>, y<sub>0</sub>, z<sub>0</sub>) and width of 2a and length of 2b is: (x-x<sub>0</sub>)<sup>2</sup>/a<sup>2</sup> +(y-y<sub>0</sub>)<sup>2</sup>/b<sup>2</sup> = 1, z=z<sub>0</sub>. The list containing coordination of the points is created through the following piece of code in Python:
 ```
-Points=[
-for i in range(corridor_points_number):
-    Points.append(np.array([a*math.sin(i*6.28/corridor_points_num) + x_0, b*math.cos(i*6.28/corridor_points_num)+y_0, z_0]))
+Points=[]
+for i in range(points_number):
+    Points.append(np.array([a*math.sin(i*6.28/points_number) + x_0, b*math.cos(i*6.28/points_number)+y_0, z_0]))
 ```
 ## 1.2. Directions of Corridors
 A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
 ```
- for i in range(len(Points)):
-        if i==len(Points)-1: # for the last point
-            Directions.append((Points[0]-Points[i])/np.linalg.norm(Points[0]-Points[i]))
-        else:
-            Directions.append((Points[i+1]-Points[i])/np.linalg.norm(Points[i+1]-Points[i]))
+for i in range(len(Points)):
+    if i==len(Points)-1: # for the last point
+        Directions.append((Points[0]-Points[i])/np.linalg.norm(Points[0]-Points[i]))
+    else:
+        Directions.append((Points[i+1]-Points[i])/np.linalg.norm(Points[i+1]-Points[i]))
 ```
 We use these direction vectors as the direction of the migration velocity, and to obtain lane cohesion error vector described in what follows.
 # 2. Velocities & Swarming Rules
