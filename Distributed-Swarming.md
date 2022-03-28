@@ -8,15 +8,15 @@ for i in range(corridor_points_number):
     Points.append(np.array([a*math.sin(i*6.28/Torus_points_num) + x_0, b*math.cos(i*6.28/Torus_points_num)+y_0, z_0]))
 ```
 ## 1.2. Directions of Corridors
-A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point nth to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
+A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
 ```
  for i in range(len(Points)):
         if i==len(Points)-1: # for the last point
-            Directions.append((Points[0]-Points[i])/np.linalg.norm(current_drone.Points[0]-current_drone.Points[i]))
+            Directions.append((Points[0]-Points[i])/np.linalg.norm(Points[0]-Points[i]))
         else:
             Directions.append((Points[i+1]-Points[i])/np.linalg.norm(Points[i+1]-Points[i]))
 ```
-
+We use these direction vectors as the direction of the migration velocity, and to obtain lane cohesion error vector described in what follows.
 # 2. Velocities & Swarming Rules
 ## 2.1. Lane Cohesion Velocity
 ## 2.2. Migration Velocity
