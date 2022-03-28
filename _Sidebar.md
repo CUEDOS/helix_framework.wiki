@@ -6,5 +6,5 @@
   * [Connecting Drones](https://github.com/CUEDOS/cascade-demo/wiki/Setting-up-the-Local-Network)
   * [Multiple Drones](https://github.com/CUEDOS/cascade-demo/wiki/Flocking-Simulation-With-Multiple-Drones-in-Gazebo)
   * [Program Flow Diagram](https://github.com/CUEDOS/cascade-demo/wiki/Program-Flow-Diagram)
-* [Swarming rules](https://github.com/CUEDOS/cascade-demo/wiki/Swarming-rules)
+* [Distributed Swarming](https://github.com/CUEDOS/cascade-demo/wiki/Distributed Swarming)
 
