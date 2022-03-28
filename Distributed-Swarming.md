@@ -5,7 +5,7 @@ We define a list of ordered points as center of a corridor in which each drone s
 ```
 Points=[
 for i in range(corridor_points_number):
-    Points.append(np.array([a*math.sin(i*6.28/Torus_points_num) + x_0, b*math.cos(i*6.28/Torus_points_num)+y_0, z_0]))
+    Points.append(np.array([a*math.sin(i*6.28/corridor_points_num) + x_0, b*math.cos(i*6.28/corridor_points_num)+y_0, z_0]))
 ```
 ## 1.2. Directions of Corridors
 A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
