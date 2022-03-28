@@ -2,9 +2,9 @@
 We define centered corridors for our drones through our Ground Control Station. The drones should decide how to move in these corridors without collision in a decentralized manner. These centered corridors have two specifications, their center points and directions. In what follows they are described. 
 ## 1.1. Points of Corridors
 We define a list of ordered points as center of a corridor in which each drone should fly without collision based on their decentralized swarming rules. It is noteworthy that the points are not time-based, but they are ordered which means that when a drone is flying based on its current point of the list, tries to pass the next point. When it has passed the next point, the point is considered as the drone’s current one. The list containing the points of each drone's corridor is sent to each drone thorough our Ground Control Station. For instance, the equation of center points of a corridor as an ellipse with origin point of (x_0, y_0, z_0) and width of 2a and length of 2b is (x-x_0)^2/a^2 +(y-y_0)^2/b^2 = 1, z=z_0. The list is created through the following piece of code in Python:
-`Points=[`
+`Points=[
 for i in range(corridor_points_number):
-    Points.append(np.array([a*math.sin(i*6.28/Torus_points_num) + x_0, b*math.cos(i*6.28/Torus_points_num)+y_0, z_0]))
+    Points.append(np.array([a*math.sin(i*6.28/Torus_points_num) + x_0, b*math.cos(i*6.28/Torus_points_num)+y_0, z_0]))`
 
 ## 1.2. Directions of Corridors
 # 2. Velocities & Swarming Rules
