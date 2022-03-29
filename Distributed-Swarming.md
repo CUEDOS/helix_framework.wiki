@@ -32,7 +32,7 @@ lane_cohesion_error=P-numpy.dot(P,Directions[current_point])*Directions[current_
 lane_cohesion_error_magnitude=np.linalg.norm(lane_cohesion_error)
 
 if np.linalg.norm(lane_cohesion_position_error) != 0:
-    v_lane_cohesion = (lane_cohesion_error_magnitude -lane_radius)*lane_cohesion_error/np.linalg.norm(lane_cohesion_error)
+    v_lane_cohesion = -1*(lane_cohesion_error_magnitude -lane_radius)*lane_cohesion_error/np.linalg.norm(lane_cohesion_error)
 ```
 ## 2.2. Migration Velocity
 ## 2.3. Rotation Velocity
