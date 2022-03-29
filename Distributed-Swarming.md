@@ -42,7 +42,7 @@ Migration velocity/force is along with the direction of the current point (a nor
 v_migration = Directions[current_point]
 ```
 ## 2.3. Rotation Velocity
-Each drone should rotate around its current direction vector. The direction of this rotation is perpendicular to both the direction vector and lane cohesion error vector. So the direction of this velocity should be the cross product of them. 
+Each drone should rotate around its current direction vector. The direction of this rotation is perpendicular to both the direction vector and lane cohesion error vector. So the direction of this velocity should be the cross product of them. We define the magnitude of rotation velocity as the magnitude of lane cohesion error over lane radius if lane cohesion error is less than lane radius, and define it as lane radius over the magnitude of lane cohesion error if lane cohesion error is equal or greater than lane radius. Therefore, the magnitude is always less than or equal to 1, and it decreases as a drone gets farther from the lane radius around the direction vector of its current point.
 ``` 
 if lane_cohesion_error_magnitude < lane_radius:
     v_rotation_magnitude = (lane_cohesion_error_magnitude /lane_radius)
