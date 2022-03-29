@@ -5,7 +5,7 @@ We define a list of ordered points as center of a corridor in which each drone s
 ```
 Points=[]
 for i in range(points_number):
-    Points.append(np.array([a*math.sin(i*6.28/points_number) + x_0, b*math.cos(i*6.28/points_number)+y_0, z_0]))
+    Points.append(numpy.array([a*math.sin(i*6.28/points_number) + x_0, b*math.cos(i*6.28/points_number)+y_0, z_0]))
 ```
 If we consider x<sub>0</sub> as 25, y<sub>0</sub> as 50, z<sub>0</sub> as 20, a (width) as 25 and b (length) as 50, we have an ellipse as shown below:
 ![](https://github.com/CUEDOS/helixio/blob/main/img/Ellipse.png)
@@ -13,15 +13,23 @@ If we consider x<sub>0</sub> as 25, y<sub>0</sub> as 50, z<sub>0</sub> as 20, a 
 ## 1.2. Directions of Corridors
 A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
 ```
+Directions=[]
 for i in range(len(Points)):
     if i==len(Points)-1: # for the last point
-        Directions.append((Points[0]-Points[i])/np.linalg.norm(Points[0]-Points[i]))
+        Directions.append((Points[0]-Points[i])/numpy.linalg.norm(Points[0]-Points[i])) #normalized direction vector
     else:
-        Directions.append((Points[i+1]-Points[i])/np.linalg.norm(Points[i+1]-Points[i]))
+        Directions.append((Points[i+1]-Points[i])/numpy.linalg.norm(Points[i+1]-Points[i])) #normalized direction vector
 ```
 We use these direction vectors as the direction of the migration velocity, and to obtain lane cohesion error vector described in what follows.
 # 2. Velocities & Swarming Rules
 ## 2.1. Lane Cohesion Velocity
+We want each drone to rotate around the line from its current point to the next point at a radius called lane radius. So we should have a velocity/force to make the drone at the right distance (lane radius) from the line. Therefore, we call this velocity/force as lane cohesion velocity/force that provides centripetal force to keep the drone at the right distance from the line. To obtain the magnitude and direction of this velocity, at first, we define lane cohesion error as shown in the following figure.
+
+As it seems from the previous figure, lane cohesion error is the shortest vector from the line to the drone. So, magnitude of lane cohesion velocity should be proportional to magnitude of lane cohesion error minus lane radius, and its direction should be along with opposite direction of the normalized lane cohesion error vector. Therefore, the code to obtain it in Python is:
+```
+lane_cohesion_error=Drone_position-Points[current_point]-numpy.dot(Drone_position-Points[current_point],Directions[current_point])*Directions[current_point]
+
+```
 ## 2.2. Migration Velocity
 ## 2.3. Rotation Velocity
 ## 2.4. Separation Velocity
