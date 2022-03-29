@@ -45,4 +45,7 @@ As we can see, when the drone was in the middle of its way from point 0 to 1, it
 The mechanism is a drone has passed point m if:
 1. It has passed all points from 0 to m-1.
 2. The dot product of the vector from point m to drone and direction from point m-1 to m is equal or greater than zero.
+The dot product is shown as follows:
+![](https://github.com/CUEDOS/helixio/blob/Numbered_swarming_class/img/Pass%20Plane.png)
+
 
