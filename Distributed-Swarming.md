@@ -48,16 +48,9 @@ if lane_cohesion_error_magnitude < lane_radius:
     v_rotation_magnitude = (lane_cohesion_error_magnitude /lane_radius)
 else:
     v_rotation_magnitude = (lane_radius / lane_cohesion_error_magnitude)
-    if (np.linalg.norm(np.cross(lane_cohesion_position_error, self.target_direction))
-            != 0
-        ):
-            v_rotation = (
-                v_rotation_magnitude
-                * np.cross(lane_cohesion_position_error, self.target_direction)
-                / np.linalg.norm(
-                    np.cross(lane_cohesion_position_error, self.target_direction)
+    if (np.linalg.norm(np.cross(lane_cohesion_error, directions[current_point])) != 0):
+        v_rotation = v_rotation_magnitude*numpy.cross(lane_cohesion_error, directions[current_point])/numpy.linalg.norm(numpy.cross(lane_cohesion_error, directions[current_point])
                 )
-            )
         else:
             v_rotation = 0
 ``` 
