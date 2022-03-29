@@ -34,16 +34,20 @@ lane_cohesion_error_magnitude=np.linalg.norm(lane_cohesion_error)
 if np.linalg.norm(lane_cohesion_position_error) != 0:
     v_lane_cohesion = -1*(lane_cohesion_error_magnitude -lane_radius)*lane_cohesion_error/np.linalg.norm(lane_cohesion_error)
 ```
-We will use lane cohesion error to obtain velocity of rotation in the following section.
-## 2.2. Rotation Velocity
-## 2.3. Migration Velocity
+We will use lane cohesion error to obtain velocity of rotation in the following sections.
+## 2.2. Migration Velocity
+Migration velocity/force is along with the direction of the current point (a normalized vector from the previous point of current point to the current point). Keep in mind that this velocity is perpendicular to lane cohesion error and velocity. The magnitude of this velocity is 1 that we can adjust it by gains assigned by a user.
+```
+v_migration = Directions[current_point]
+```
+## 2.3. Rotation Velocity
 ## 2.4. Separation Velocity
-## 2.5. Determining When a Point is Passed
+## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
 ![](https://github.com/CUEDOS/helixio/blob/Numbered_swarming_class/img/not%20pass%20-%20edited.png)
 As we can see, when the drone was in the middle of its way from point 0 to 1, it changed its current point to 1, and changed its path and direction to point 1 to 2 without completing its path from point 0 to 1. This problem is more sensible when the number of the points are not high. To solve this problem and make the movement of the drones smoother, we define a mechanism based on dot product (not closest distance) to determine and find out when a drone has passed a point next to its current point.
 The mechanism is a drone has passed point m if:
-1. It has passed all points from 0 to m-1.
+1. It has passed all points from the current point to m-1.
 2. The dot product of the vector from point m to drone and direction from point m-1 to m is equal or greater than zero.
 The dot product is shown as follows:
 ![](https://github.com/CUEDOS/helixio/blob/Numbered_swarming_class/img/Pass%20Plane.png)
