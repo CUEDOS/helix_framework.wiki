@@ -48,11 +48,11 @@ if lane_cohesion_error_magnitude < lane_radius:
     v_rotation_magnitude = (lane_cohesion_error_magnitude /lane_radius)
 else:
     v_rotation_magnitude = (lane_radius / lane_cohesion_error_magnitude)
-    if (np.linalg.norm(np.cross(lane_cohesion_error, directions[current_point])) != 0):
-        v_rotation = v_rotation_magnitude*numpy.cross(lane_cohesion_error, directions[current_point])/numpy.linalg.norm(numpy.cross(lane_cohesion_error, directions[current_point])
-                )
-        else:
-            v_rotation = 0
+    cross_prod=numpy.cross(lane_cohesion_error, directions[current_point]
+    if (np.linalg.norm(cross_prod)) != 0):
+        v_rotation = v_rotation_magnitude*cross_prod/numpy.linalg.norm(cross_prod))
+    else:
+        v_rotation = numpy.array([0, 0, 0])
 ``` 
 ## 2.4. Separation Velocity
 ## 2.5. Passing Points
