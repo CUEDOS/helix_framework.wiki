@@ -57,7 +57,7 @@ else:
 ## 2.4. Separation Velocity
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
-https://github.com/CUEDOS/helixio/blob/main/img/not%20pass%20-%20edited.png
+![](https://github.com/CUEDOS/helixio/blob/main/img/not%20pass%20-%20edited.png)
 As we can see, when the drone was in the middle of its way from point 0 to 1, it changed its current point to 1, and changed its path and direction to point 1 to 2 without completing its path from point 0 to 1. This problem is more sensible when the number of the points are not high. To solve this problem and make the movement of the drones smoother, we define a mechanism based on dot product (not closest distance) to determine and find out when a drone has passed a point next to its current point.
 The mechanism explains that a drone has passed point m if:
 1. It has passed all points from the current point to m-1.
