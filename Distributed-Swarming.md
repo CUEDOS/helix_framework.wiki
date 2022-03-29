@@ -22,6 +22,7 @@ for i in range(len(Points)):
 ```
 We use these direction vectors as the direction of the migration velocity, and to obtain lane cohesion error vector described in what follows.
 # 2. Velocities & Swarming Rules
+There are four target velocities to make drones move forward and rotate at the right distance from the direction vectors without collision in corridors. These velocities are described in what follows.  
 ## 2.1. Lane Cohesion Velocity
 We want each drone to rotate around the line from its current point to the next point at a radius called lane radius. So we should have a velocity/force to make the drone at the right distance (lane radius) from the line. Therefore, we call this velocity/force as lane cohesion velocity/force that provides centripetal force to keep the drone at the right distance from the line. To obtain the magnitude and direction of this velocity, at first, we define lane cohesion error as shown in the following figure.
 ![](https://github.com/CUEDOS/helixio/blob/Numbered_swarming_class/img/Lane%20cohesion%20radius.png)
@@ -36,7 +37,7 @@ if np.linalg.norm(lane_cohesion_position_error) != 0:
 ```
 We will use lane cohesion error to obtain velocity of rotation in the following sections.
 ## 2.2. Migration Velocity
-Migration velocity/force is along with the direction of the current point (a normalized vector from the previous point of current point to the current point). Keep in mind that this velocity is perpendicular to lane cohesion error and velocity. The magnitude of this velocity is 1 that we can adjust it by gains assigned by a user.
+Migration velocity/force is along with the direction of the current point (a normalized vector from the previous point of current point to the current point) to make drones move forwad. Keep in mind that this velocity is perpendicular to lane cohesion error and velocity. The magnitude of this velocity is 1 that we can adjust it by gains assigned by a user.
 ```
 v_migration = Directions[current_point]
 ```
