@@ -34,7 +34,9 @@ lane_cohesion_error_magnitude=np.linalg.norm(lane_cohesion_error)
 if np.linalg.norm(lane_cohesion_position_error) != 0:
     v_lane_cohesion = -1*(lane_cohesion_error_magnitude -lane_radius)*lane_cohesion_error/np.linalg.norm(lane_cohesion_error)
 ```
-## 2.2. Migration Velocity
-## 2.3. Rotation Velocity
+We will use lane cohesion error to obtain velocity of rotation in the following section.
+## 2.2. Rotation Velocity
+## 2.3. Migration Velocity
 ## 2.4. Separation Velocity
 ## 2.5. Determining When a Point is Passed
+
