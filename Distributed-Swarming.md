@@ -41,7 +41,25 @@ Migration velocity/force is along with the direction of the current point (a nor
 v_migration = Directions[current_point]
 ```
 ## 2.3. Rotation Velocity
-Each drone should rotate around its current direction vector. The direction of this rotation is perpendicular to both the direction vector and lane cohesion error vector. 
+Each drone should rotate around its current direction vector. The direction of this rotation is perpendicular to both the direction vector and lane cohesion error vector.
+``` 
+if lane_cohesion_error_magnitude < lane_radius:
+    v_rotation_magnitude = (lane_cohesion_error_magnitude /lane_radius)
+else:
+    v_rotation_magnitude = (lane_radius / lane_cohesion_error_magnitude)
+    if (np.linalg.norm(np.cross(lane_cohesion_position_error, self.target_direction))
+            != 0
+        ):
+            v_rotation = (
+                v_rotation_magnitude
+                * np.cross(lane_cohesion_position_error, self.target_direction)
+                / np.linalg.norm(
+                    np.cross(lane_cohesion_position_error, self.target_direction)
+                )
+            )
+        else:
+            v_rotation = 0
+``` 
 ## 2.4. Separation Velocity
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
