@@ -27,8 +27,12 @@ We want each drone to rotate around the line from its current point to the next 
 
 As it seems from the previous figure, lane cohesion error is the shortest vector from the line to the drone. So, magnitude of lane cohesion velocity should be proportional to magnitude of lane cohesion error minus lane radius, and its direction should be along with opposite direction of the normalized lane cohesion error vector. Therefore, the code to obtain it in Python is:
 ```
-lane_cohesion_error=Drone_position-Points[current_point]-numpy.dot(Drone_position-Points[current_point],Directions[current_point])*Directions[current_point]
+P=Drone_position-Points[current_point]
+lane_cohesion_error=P-numpy.dot(P,Directions[current_point])*Directions[current_point]
+lane_cohesion_error_magnitude=np.linalg.norm(lane_cohesion_error)
 
+if np.linalg.norm(lane_cohesion_position_error) != 0:
+    v_lane_cohesion = (lane_cohesion_error_magnitude -lane_radius)*lane_cohesion_error/np.linalg.norm(lane_cohesion_error)
 ```
 ## 2.2. Migration Velocity
 ## 2.3. Rotation Velocity
