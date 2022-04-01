@@ -25,7 +25,6 @@ We use these direction vectors as the direction of the migration velocity, and t
 There are four target velocities to make drones move forward and rotate at the right distance from the direction vectors without collision in corridors. These velocities are described in what follows.  
 ## 2.1. Lane Cohesion Velocity
 We want each drone to rotate around the line from its current point to the next point at a radius called lane radius. So we should have a velocity/force to make the drone at the right distance (lane radius) from the line. Therefore, we call this velocity/force as lane cohesion velocity/force that provides centripetal force to keep the drone at the right distance from the line. To obtain the magnitude and direction of this velocity, at first, we define lane cohesion error as shown in the following figure.
-![](https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png)
 ![](https://github.com/CUEDOS/helixio/blob/main/img/Lane%20cohesion%20radius.png)
 As it seems from the previous figure, lane cohesion error is the shortest vector from the line to the drone. So, magnitude of lane cohesion velocity should be proportional to magnitude of lane cohesion error minus lane radius, and its direction should be along with opposite direction of the normalized lane cohesion error vector. Therefore, the code to obtain it in Python is:
 ```
@@ -57,7 +56,7 @@ else:
 ``` 
 ## 2.4. Separation Velocity
 To prevent collision of drones in swarming, we define a velocity/force called separation velocity to separate them. Each drone has a feedback of other drones' velocities, so each drone can calculate its own separation velocity. The whole separation velocity for a drone, is the sum of separation velocities between the drone and other drones. The direction of each separation velocity is along with a vector from another drone to the drone (to push the drone away), and its magnitude is based on their distance. The figure and equation of the magnitude of separation velocity are shown below:
-
+![](https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png)
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
 ![](https://github.com/CUEDOS/helixio/blob/main/img/not%20passed%20points.png)
