@@ -9,7 +9,6 @@ for i in range(points_number):
 ```
 If we consider x<sub>0</sub> as 25, y<sub>0</sub> as 50, z<sub>0</sub> as 20, a (width) as 25 and b (length) as 50, we have an ellipse as shown below:
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/Ellipse.png" , width="2000")</p>
-
 ## 1.2. Directions of Corridors
 A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
 ```
