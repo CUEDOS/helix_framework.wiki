@@ -65,7 +65,7 @@ The mechanism explains that a drone has passed point m if:
 1. It has passed all points from the current point to m-1.
 2. The dot product of the vector from point m to drone and direction vector from point m-1 to m is equal or greater than zero.
 The dot product is shown as follows:
-![width="200"](https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png)
+<img, src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png", width="200", height="whatever")
 
 Then if the drone has passed point m, point m will be the current point. We continue to find the passed points as long as the dot product for points after the current point is zero or positive. When the dot product is negative, the loop to find the current point stops until the next time we run the loop to find the current point.
 And the result of the mechanism for the previous example is:
