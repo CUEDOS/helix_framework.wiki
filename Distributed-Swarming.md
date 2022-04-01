@@ -8,8 +8,9 @@ for i in range(points_number):
     Points.append(numpy.array([a*math.sin(i*6.28/points_number) + x_0, b*math.cos(i*6.28/points_number)+y_0, z_0]))
 ```
 If we consider x<sub>0</sub> as 25, y<sub>0</sub> as 50, z<sub>0</sub> as 20, a (width) as 25 and b (length) as 50, we have an ellipse as shown below:
-![](https://github.com/CUEDOS/helixio/blob/main/img/Ellipse.png)
-
+<p align="center">
+<img src="https://github.com/CUEDOS/helixio/blob/main/img/Ellipse.png" , width="650")
+</p>
 ## 1.2. Directions of Corridors
 A direction vector at a point of a corridor, is a vector that a drone should fly and move forward along with in the corridor. Therefore, we create a list of directions, in which n<sup>th</sup> element (n<sup>th</sup> direction) is a normalized vector from point n<sup>th</sup> to (n+1)<sup>th</sup>. The list containing vector of directions is obtained through the following piece of code in Python:
 ```
@@ -57,7 +58,7 @@ else:
 ## 2.4. Separation Velocity
 To prevent collision of drones in swarming, we define a velocity/force called separation velocity to separate them. Each drone has a feedback of other drones' velocities, so each drone can calculate its own separation velocity. The whole separation velocity for a drone, is the sum of separation velocities between the drone and other drones. The direction of each separation velocity is along with a vector from another drone to the drone (to push the drone away), and its magnitude is based on their distance. The figure and equation of the magnitude of separation velocity are shown below:
 <p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400" height="whatever">
+<img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400">
 </p>
 
 ## 2.5. Passing Points
@@ -71,10 +72,10 @@ The mechanism explains that a drone has passed point m if:
 2. The dot product of the vector from point m to drone and direction vector from point m-1 to m is equal or greater than zero.
 The dot product is shown as follows:
 <p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png" width="650" height="whatever">
+<img src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png" width="650">
 </p>
 Then if the drone has passed point m, point m will be the current point. We continue to find the passed points as long as the dot product for points after the current point is zero or positive. When the dot product is negative, the loop to find the current point stops until the next time we run the loop to find the current point.
 And the result of the mechanism for the previous example is:
 <p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" width="650", height="whatever")
+<img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" width="650")
 </p>
