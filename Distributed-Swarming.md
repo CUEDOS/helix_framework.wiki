@@ -8,7 +8,6 @@ for i in range(points_number):
     Points.append(numpy.array([a*math.sin(i*6.28/points_number) + x_0, b*math.cos(i*6.28/points_number)+y_0, z_0]))
 ```
 If we consider x<sub>0</sub> as 25, y<sub>0</sub> as 50, z<sub>0</sub> as 20, a (width) as 25 and b (length) as 50, we have an ellipse as shown below:
-
 <p align="center">
 <img src="https://github.com/CUEDOS/helixio/blob/main/img/Ellipse.png" , width="2000")
 </p>
