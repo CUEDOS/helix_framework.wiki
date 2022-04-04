@@ -57,9 +57,11 @@ else:
     v_rotation = numpy.array([0, 0, 0])
 ```
 ## 2.4. Separation Velocity
-To prevent collision of drones in swarming, we define a velocity/force called separation velocity to separate them. Each drone has a feedback of other drones' velocities, so each drone can calculate its own separation velocity. The whole separation velocity for a drone, is the sum of separation velocities between the drone and other drones. The direction of each separation velocity is along with a vector from another drone to the drone (to push the drone away), and its magnitude is based on their distance. The figure and equation of the magnitude of separation velocity between two drones are shown below:
+To prevent collision of drones in swarming, we define a velocity/force called separation velocity to separate them. Each drone has a feedback of other drones' velocities, so each drone can calculate its own separation velocity. The whole separation velocity for a drone, is the sum of separation velocities between the drone and other drones. The direction of each separation velocity is along with a vector from another drone to the drone (to push the drone away), and its magnitude is based on their distance. The figure of the magnitude of separation velocity between two drones are shown below:
 
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400"></p>
+
+And the equation based on the above figure is:
 
 <p align="center"><img src="https://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20%5Chuge%20%5Cleft%5C%7B%5Cbegin%7Bmatrix%7D%20%5C%21%20%5C%21%20%5C%21%200%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%5C%2C%5C%2C%20%28d%3Er_%7Bconflict%7D%29%20%5C%5C%20%5Cfrac%7B%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20r_%7Bconflict%7D%5C%2C%20-%5C%2C%20d%7D%7Br_%7Bconflict%7D%5C%2C%20-%5C%2C%20r_%7Bcollision%7D%7D%20%5C%3A%20%5Cfrac%7B%5Cvec%7Bx%7D%7D%7Bd%7D%20%5C%3A%20%5C%3A%20%5C%3A%20%5C%3A%20%28r_%7Bcollision%7D%3C%20d%5Cleq%20r_%7Bconflict%7D%29%20%5C%5C%20%5C%21%20%5C%21%20%5C%21%201%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%5C%2C%20%5C%2C%20%28d%5Cleq%20r_%7Bcollision%7D%29%20%5Cend%7Bmatrix%7D%5Cright."></p>
 
