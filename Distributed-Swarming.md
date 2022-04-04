@@ -30,7 +30,7 @@ We want each drone to rotate around the line from its current point to the next 
 
 As it seems from the previous figure, lane cohesion error is the shortest vector from the line to the drone. So, magnitude of lane cohesion velocity should be proportional to magnitude of lane cohesion error minus lane radius, and its direction should be along with opposite direction of the normalized lane cohesion error vector. Therefore, the code to obtain it in Python is:
 ```
-P=Drone_position-Points[current_point]
+P=Drone.position-Points[current_point]
 lane_cohesion_error=P-numpy.dot(P,Directions[current_point])*Directions[current_point]
 lane_cohesion_error_magnitude=np.linalg.norm(lane_cohesion_error)
 
@@ -97,4 +97,4 @@ Then if the drone has passed point m, point m will be the current point. We cont
 And the result of the mechanism for the previous example is:
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" , width="900")</p>
 
-# Preparations after and before a Mission
+# 3. Preparations after and before a Mission
