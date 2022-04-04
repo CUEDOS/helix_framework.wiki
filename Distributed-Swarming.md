@@ -21,7 +21,7 @@ for i in range(len(Points)):
         Directions.append((Points[i+1]-Points[i])/numpy.linalg.norm(Points[i+1]-Points[i])) #normalized direction vector
 ```
 We use these direction vectors as the direction of the migration velocity, and to obtain lane cohesion error vector described in what follows.
-# 2. Velocities & Swarming Rules
+# 2. Velocities & Swarming Rules During a Mission
 There are four target velocities to make drones move forward and rotate at the right distance from the direction vectors without collision in corridors. These velocities are described in what follows.  
 ## 2.1. Lane Cohesion Velocity
 We want each drone to rotate around the line from its current point to the next point at a radius called lane radius. So we should have a velocity/force to make the drone at the right distance (lane radius) from the line. Therefore, we call this velocity/force as lane cohesion velocity/force that provides centripetal force to keep the drone at the right distance from the line. To obtain the magnitude and direction of this velocity, at first, we define lane cohesion error as shown in the following figure.
@@ -96,3 +96,5 @@ The dot product is shown as follows:
 Then if the drone has passed point m, point m will be the current point. We continue to find the passed points as long as the dot product for points after the current point is zero or positive. When the dot product is negative, the loop to find the current point stops until the next time we run the loop to find the current point.
 And the result of the mechanism for the previous example is:
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" , width="900")</p>
+
+# Preparations after and before a Mission
