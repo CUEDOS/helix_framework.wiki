@@ -25,7 +25,7 @@ We use these direction vectors as the direction of the migration velocity, and t
 There are four target velocities to make drones move forward and rotate at the right distance from the direction vectors without collision in corridors. These velocities are described in what follows.  
 ## 2.1. Lane Cohesion Velocity
 We want each drone to rotate around the line from its current point to the next point at a radius called lane radius. So we should have a velocity/force to make the drone at the right distance (lane radius) from the line. Therefore, we call this velocity/force as lane cohesion velocity/force that provides centripetal force to keep the drone at the right distance from the line. To obtain the magnitude and direction of this velocity, at first, we define lane cohesion error as shown in the following figure.
-<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/Lane%20cohesion%20radius.png" width="600">
+<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/Lane%20cohesion%20radius.png" width="600"></p>
 As it seems from the previous figure, lane cohesion error is the shortest vector from the line to the drone. So, magnitude of lane cohesion velocity should be proportional to magnitude of lane cohesion error minus lane radius, and its direction should be along with opposite direction of the normalized lane cohesion error vector. Therefore, the code to obtain it in Python is:
 ```
 P=Drone_position-Points[current_point]
