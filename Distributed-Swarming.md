@@ -65,7 +65,7 @@ To prevent collision of drones in swarming, we define a velocity/force called se
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
 
 <p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/main/img/not%20passed%20points.png" width="650" height="whatever">
+<img src="https://github.com/CUEDOS/helixio/blob/main/img/not%20passed%20points.png" width="900" height="whatever">
 </p>
 
 As we can see, when the drone was in the middle of its way from point 0 to 1, it changed its current point to 1, and changed its path and direction to point 1 to 2 without completing its path from point 0 to 1. This problem is more sensible when the number of the points are not high. To solve this problem and make the movement of the drones smoother, we define a mechanism based on dot product (not closest distance) to determine and find out when a drone has passed a point next to its current point.
@@ -76,4 +76,4 @@ The dot product is shown as follows:
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png" width="650"></p>
 Then if the drone has passed point m, point m will be the current point. We continue to find the passed points as long as the dot product for points after the current point is zero or positive. When the dot product is negative, the loop to find the current point stops until the next time we run the loop to find the current point.
 And the result of the mechanism for the previous example is:
-<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" , width="700")</p>
+<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" , width="900")</p>
