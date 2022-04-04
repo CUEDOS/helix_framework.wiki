@@ -57,9 +57,7 @@ else:
 ## 2.4. Separation Velocity
 To prevent collision of drones in swarming, we define a velocity/force called separation velocity to separate them. Each drone has a feedback of other drones' velocities, so each drone can calculate its own separation velocity. The whole separation velocity for a drone, is the sum of separation velocities between the drone and other drones. The direction of each separation velocity is along with a vector from another drone to the drone (to push the drone away), and its magnitude is based on their distance. The figure and equation of the magnitude of separation velocity between two drones are shown below:
 
-<p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400">
-</p>
+<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400"></p>
 
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
@@ -73,9 +71,7 @@ The mechanism explains that a drone has passed point m if:
 1. It has passed all points from the current point to m-1.
 2. The dot product of the vector from point m to drone and direction vector from point m-1 to m is equal or greater than zero.
 The dot product is shown as follows:
-<p align="center">
-<img src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png" width="650">
-</p>
+<p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/Pass%20Plane.png" width="650"></p>
 Then if the drone has passed point m, point m will be the current point. We continue to find the passed points as long as the dot product for points after the current point is zero or positive. When the dot product is negative, the loop to find the current point stops until the next time we run the loop to find the current point.
 And the result of the mechanism for the previous example is:
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/main/img/passed%20points.png" , width="700")</p>
