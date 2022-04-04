@@ -65,10 +65,21 @@ And the equation of separation velocity between two drone based on the above fig
 
 <p align="center"><img src="https://latex.codecogs.com/png.latex?%5Cdpi%7B80%7D%20%5Cbg_white%20%5Chuge%20%5Cleft%5C%7B%5Cbegin%7Bmatrix%7D%20%5C%21%20%5C%21%20%5C%21%20v_%7Bsep%7D%3D0%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%5C%2C%20%28d%3Er_%7Bconf%7D%29%20%5C%5C%20v_%7Bsep%7D%3D%5Cfrac%7B%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20%5C%21%20r_%7Bconf%7D%5C%2C%20-%5C%2C%20d%7D%7Br_%7Bconf%7D%5C%2C%20-%5C%2C%20r_%7Bcoll%7D%7D%20%5C%3A%20%5Cfrac%7B%5Cvec%7Bx%7D%7D%7Bd%7D%20%5C%3A%20%5C%3A%20%5C%3A%20%5C%3A%20%28r_%7Bcoll%7D%3C%20d%5Cleq%20r_%7Bconf%7D%29%20%5C%5C%20%5C%21%20%5C%21%20%5C%21%20v_%7Bsep%7D%3D1%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%5C%3B%20%28d%5Cleq%20r_%7Bcoll%7D%29%20%5Cend%7Bmatrix%7D%5Cright."></p>
 
-In the above equation, r<sub>conf</sub>, r<sub>coll</sub> and v<sub>sep</sub> refer to radius of conflict area, radius of collision area and separation velocity, respectively.
+In the above equation, r<sub>conf</sub>, r<sub>coll</sub> and v<sub>sep</sub> refer to radius of conflict area, radius of collision area and separation velocity, respectively. 
+The Python code to calculate total separation velocity is:
 ``` 
-
-``` 
+v_separation = np.array([0, 0, 0])
+for drone in swarm:
+    if drone == Drone:
+        continue
+    x = Drone.position - numpy.array(drone.position)
+    d = np.linalg.norm(x)
+    if d <= r_conflict and d > r_collision and d != 0:
+        v_separation = v_separation + ((x / d) * (r_conflict - d / r_conflict - r_collision))
+    if d <= r_collision and d != 0:
+        v_separation = v_separation + 1 * (x / d)
+```
+Note that object Drone in the above code refers to the drone currently running the code, and swarm contains objects of all the drones.
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
 
