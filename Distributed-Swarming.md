@@ -70,8 +70,7 @@ We should define a mechanism to check if the drone has passed the points next to
 <img src="https://github.com/CUEDOS/helixio/blob/main/img/not%20passed%20points.png" width="900" height="whatever">
 </p>
 
-
-    $\frac{4z^3}{16}$
+![](https://latex.codecogs.com/gif.latex?x%5E3)
 
 As we can see, when the drone was in the middle of its way from point 0 to 1, it changed its current point to 1, and changed its path and direction to point 1 to 2 without completing its path from point 0 to 1. This problem is more sensible when the number of the points are not high. To solve this problem and make the movement of the drones smoother, we define a mechanism based on dot product (not closest distance) to determine and find out when a drone has passed a point next to its current point.
 The mechanism explains that a drone has passed point m if:
