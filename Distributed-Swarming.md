@@ -61,7 +61,7 @@ To prevent collision of drones in swarming, we define a velocity/force called se
 
 <p align="center"><img src="https://github.com/CUEDOS/helixio/blob/images/img/V_separation.png" width="400"></p>
 
-$\frac{overrightarrow{x}}{d}$
+$\frac{\overrightarrow{AB}}{d}$
 
 ## 2.5. Passing Points
 We should define a mechanism to check if the drone has passed the points next to its current point or not. If we just consider closest distance to determine the drone's current point, we will face a problem as shown in the photo below:
