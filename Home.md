@@ -9,6 +9,6 @@ Welcome to the CASCADE UAV Swarming demonstration project wiki! You can find use
   * [Multiple Drones](https://github.com/CUEDOS/cascade-demo/wiki/Flocking-Simulation-With-Multiple-Drones-in-Gazebo)
   * [Program Flow Diagram](https://github.com/CUEDOS/cascade-demo/wiki/Program-Flow-Diagram)
 * [Distributed Swarming](https://github.com/CUEDOS/cascade-demo/wiki/Distributed-Swarming)
-
+* [Pixhawk Flight Visualization](https://github.com/CUEDOS/cascade-demo/wiki/Flight-Visualization)
 
 ![](https://github.com/CUEDOS/cascade-demo/blob/main/img/Cascade.png)
