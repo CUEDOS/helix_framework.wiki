@@ -4,9 +4,13 @@ PX4 has some online tools to visualize Pixhawk flight records we can use to visu
 directory: directory of the folder containing all the ulog files of the drones we want to visualize
 
 ref_lat: latitude of geodetic origin reference point 
+
 ref_long: longitude of geodetic origin reference point 
+
 ref_alt: altitude of geodetic origin reference point
+
 drone_size: size of drones in visualization
+
 ticks_num: number of ticks for each Cartesian axis
 
 Note: if a user does not provide one arguments of ref_lat, ref_long and ref_alt, the function considers a point with the least latitude, longitude and altitude as the reference point
